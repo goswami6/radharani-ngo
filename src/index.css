@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  /* 🍷 The Authority Color (From Logo Background) */
+  --maroon: 128 0 0;          /* #800000 - Deep, trustworthy red */
+  --maroon-dark: 85 0 0;      /* For deep shadows and hover states */
+
+  /* ⚜️ The Divine Accents (From Logo Gold) */
+  --gold: 197 160 89;         /* #C5A059 - Classic Gold */
+  --gold-light: 232 211 162;  /* For soft hover highlights */
+  
+  /* 🐚 Premium Neutrals */
+  --background: 252 250 247;  /* Off-white/Ivory (Warmer than pure white) */
+  --foreground: 28 25 23;     /* Near-black with a hint of warmth */
+  --surface: 255 255 255;     /* Pure white for cards to pop */
+  
+  /* Semantic Mappings */
+  --primary: var(--maroon);
+  --accent: var(--gold);
+}
+
+/* 🌿 Global Refinements */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 🖋️ Heritage Typography */
+h1, h2, h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  /* Headlines in Maroon feel more NGO-focused */
+  letter-spacing: -0.02em;
+}
+
+/* 🔗 Refined Premium Components */
+
+.btn-premium {
+  /* Use Maroon for the primary action to ensure trust */
+  background: rgb(var(--maroon));
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.8rem 2rem;
+  border-radius: 4px; /* Slightly squared corners feel more "established" than pill-shaped */
+  border: 1px solid rgb(var(--maroon));
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+}
+
+.btn-premium:hover {
+  background: transparent;
+  color: rgb(var(--maroon));
+  box-shadow: 0 4px 20px rgba(128, 0, 0, 0.15);
+}
+
+/* 🏆 The Gold Accent Button (For "Donate" or Secondary Actions) */
+.btn-gold {
+  background: rgb(var(--gold));
+  color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.1);
+}
+
+/* 🖼️ Card Styling */
+.card-luxury {
+  background: rgb(var(--surface));
+  /* Very thin gold top border for a "Premium" touch */
+  border-top: 3px solid rgb(var(--gold));
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  padding: 2.5rem;
+  transition: all 0.3s ease;
+}
+
+.card-luxury:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px -20px rgba(128, 0, 0, 0.1);
+}
